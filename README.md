@@ -54,9 +54,10 @@ To switch between the plugs, use the dropdown arrow on the right of the Tapo Plu
 
 The program will do a quick poll after every plug that is added, and it will automatically poll all plugs every 60 seconds with a countdown at the bottom of the window.
 
-<img width="520" height="669" alt="image" src="https://github.com/user-attachments/assets/c957b3f8-88ae-40ac-88a5-1a7328a80fe3" />
+<img width="520" height="669" alt="1" src="https://github.com/user-attachments/assets/033bdfe2-d702-48a2-bcc1-75f933cc7124" />
 
-<img width="520" height="669" alt="image" src="https://github.com/user-attachments/assets/c27212ee-4010-46ad-8275-736a53673898" />
+<img width="520" height="669" alt="2" src="https://github.com/user-attachments/assets/572d7c8b-1e74-4331-8115-a67c9a92ade1" />
+
 
 ### **SEARCHING FOR PLUGS**
 
@@ -64,9 +65,9 @@ The second tab Search menu is for finding Tapo plugs on the network. Since I don
 
 Be aware that I can't determine what is and what is not a Tapo plug. If you have other Tapo devices on your network, they will show up here too. Don't add them as it will cause errors until you remove them. The MAC address is printed on the bottom of all Tapo plugs, so it should be easy to figure out what device is which.
 
-<img width="520" height="669" alt="image" src="https://github.com/user-attachments/assets/bd5417cc-5559-44e8-8eb5-2f04ffa7a6cc" />
+<img width="520" height="669" alt="3" src="https://github.com/user-attachments/assets/8321db5b-65da-449e-b01d-56ed53ad4a3d" />
 
-<img width="520" height="669" alt="image" src="https://github.com/user-attachments/assets/f2d09b16-c491-4cfc-8b59-1dc91aad6688" />
+<img width="520" height="669" alt="4" src="https://github.com/user-attachments/assets/18eb7cfe-c278-4e26-a848-ff9309d82d16" />
 
 ### **TRAY ICON**
 
